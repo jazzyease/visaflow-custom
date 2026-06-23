@@ -1,0 +1,106 @@
+{
+  "generatedAt": "2026-06-23T04:50:37.772Z",
+  "routeCount": 15,
+  "assetCount": 208,
+  "failedAssetCount": 9,
+  "routes": [
+    {
+      "route": "/",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/index.html"
+    },
+    {
+      "route": "/about",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/about/index.html"
+    },
+    {
+      "route": "/blog",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/blog/index.html"
+    },
+    {
+      "route": "/blog/avoid-visa-rejection",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/blog/avoid-visa-rejection/index.html"
+    },
+    {
+      "route": "/blog/student-visa-guide",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/blog/student-visa-guide/index.html"
+    },
+    {
+      "route": "/blog/visa-application-essentials",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/blog/visa-application-essentials/index.html"
+    },
+    {
+      "route": "/contact",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/contact/index.html"
+    },
+    {
+      "route": "/family-dependent-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/family-dependent-visa/index.html"
+    },
+    {
+      "route": "/investor-business-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/investor-business-visa/index.html"
+    },
+    {
+      "route": "/privacy",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/privacy/index.html"
+    },
+    {
+      "route": "/residence-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/residence-visa/index.html"
+    },
+    {
+      "route": "/student-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/student-visa/index.html"
+    },
+    {
+      "route": "/terms-of-service",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/terms-of-service/index.html"
+    },
+    {
+      "route": "/tourist-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/tourist-visa/index.html"
+    },
+    {
+      "route": "/work-visa",
+      "output": "/Users/taranveersinghbagga/Documents/New project/visaflow-local/work-visa/index.html"
+    }
+  ],
+  "failedAssets": [
+    {
+      "url": "https://fonts.gstatic.com",
+      "error": "Error: Failed to fetch https://fonts.gstatic.com: HTTP 404"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/",
+      "error": "Error: Failed to fetch https://fonts.gstatic.com/s/: HTTP 404"
+    },
+    {
+      "url": "https://framerusercontent.com/third-party-assets/fontshare/",
+      "error": "Error: EISDIR: illegal operation on a directory, open '/Users/taranveersinghbagga/Documents/New project/visaflow-local/mirror/framerusercontent.com/third-party-assets/fontshare'"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/eventemitter3/index.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/eventemitter3/index.js: HTTP 403"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/hoist-non-react-statics/node_modules/react-is/cjs/react-is.production.min.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/hoist-non-react-statics/node_modules/react-is/cjs/react-is.production.min.js: HTTP 403"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/hoist-non-react-statics/node_modules/react-is/index.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/hoist-non-react-statics/node_modules/react-is/index.js: HTTP 403"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/hoist-non-react-statics/dist/hoist-non-react-statics.cjs.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/hoist-non-react-statics/dist/hoist-non-react-statics.cjs.js: HTTP 403"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/fontfaceobserver/fontfaceobserver.standalone.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/fontfaceobserver/fontfaceobserver.standalone.js: HTTP 403"
+    },
+    {
+      "url": "https://framerusercontent.com/node_modules/dataloader/index.js",
+      "error": "Error: Failed to fetch https://framerusercontent.com/node_modules/dataloader/index.js: HTTP 403"
+    }
+  ]
+}
